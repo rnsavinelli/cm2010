@@ -1,0 +1,96 @@
+% Notes Template
+% Template version: v0.4.1
+% https://github.com/rnsavinelli/notes-template
+%
+%!TEX encoding = UTF-8 Unicode
+
+% Document-class options:
+\documentclass{article}
+
+% Package includes and formatting settings -----------
+% ----------------------------------------------------
+
+% Font encoding - 8-bit fonts
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[sc, osf]{mathpazo}
+\usepackage[none]{hyphenat}
+
+\sloppy
+
+%To be used on tables
+\usepackage{float}
+
+% Used to draw functions
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+
+% Coloured tables
+\usepackage[table,xcdraw]{xcolor}
+
+\usepackage{hyperref}
+
+% These settings should be modified
+\def\authorsname{Savinelli Roberto Nicolás}
+\def\authorsemail{rns18@student.london.ac.uk}
+\def\course{Software Design and Development (CM2010)}
+\def\courseyear{2025}
+\def\typeoffile{Midterm Coursework Assignment}
+\def\university{University of London}
+\def\studentnumber{220322926}
+
+% PDF Settings
+\hypersetup{
+    pdfauthor = {\authorsname},
+    pdftitle = {\course, \typeoffile},
+    pdfsubject = {\course, \typeoffile},
+}
+
+% HREF settings
+\hypersetup{
+    colorlinks = true,
+    urlcolor = blue,
+    linkcolor = black
+}
+
+% LaTeX' own graphics handling
+\usepackage{graphicx}
+
+% AMS-LaTeX extensions for mathematical typesetting.
+\usepackage{amsmath,amsthm,amsfonts,amssymb,mathrsfs}
+
+\usepackage{chngcntr}
+
+% \today commands
+\usepackage{datetime}
+\newdateformat{monthyeardate}{%
+  \monthname[\THEMONTH], \THEYEAR}
+
+% Title, section, and topic formatting
+\usepackage{titlesec}
+
+% Content of the document ----------------------------------------------------
+% ----------------------------------------------------------------------------
+
+\begin{document}
+
+\title{\course\\ \typeoffile}
+\date{\monthyeardate\today}
+\author{\authorsname \\ \texttt{\href{mailto:\authorsemail}{\authorsemail}} \\ Student Number: \studentnumber \\ \\ 
+\university}
+
+\maketitle
+
+% Include as many files as needed. This approach is taken to reduce the amount
+% of information contained inside this very same document. It is not mandatory
+% to use external files to add your content, but it is advisable.
+%
+% \input is preferred over \include since the latter automatically appends a
+% page break. Depending of your use case you might prefer one over the other.
+
+\input{content}
+
+% End of the document --------------------------------------------------------
+% ----------------------------------------------------------------------------
+
+\end{document}
