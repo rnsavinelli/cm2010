@@ -1,0 +1,1 @@
+g++ test.cpp -I/opt/homebrew/Cellar/cppunit/1.15.1/include -L/opt/homebrew/Cellar/cppunit/1.15.1/lib -lcppunit -o test
